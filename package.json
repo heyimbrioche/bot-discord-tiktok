@@ -1,0 +1,40 @@
+{
+  "name": "discord-tiktok-bot",
+  "version": "1.0.0",
+  "description": "Un bot Discord professionnel qui surveille automatiquement les comptes TikTok et envoie les nouvelles vidéos dans un canal Discord configuré.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "tiktok",
+    "discord-bot",
+    "tiktok-monitor",
+    "automation",
+    "discord.js",
+    "social-media"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/votre-username/discord-tiktok-bot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/votre-username/discord-tiktok-bot/issues"
+  },
+  "homepage": "https://github.com/votre-username/discord-tiktok-bot#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.8.2",
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.4.5",
+    "jsdom": "^26.0.0"
+  }
+}
